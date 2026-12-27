@@ -46,10 +46,11 @@ When multiple Genome Units interact in a transaction, their properties can be co
 - [Composition Rules (v0.1)](docs/03-composition-rules.md)
 - [On-chain encoding (v0.1)](docs/04-on-chain-encoding.md)
 - [Examples](examples/)
+- [FormalSpecHash tool](tools/formal-spec-hash/)
 
 ## Project status
 
-Phase 0 / Phase 1
+Phase 0 / Phase 1 / early Phase 2
 
 - [x] Repository
 - [x] Vision document
@@ -60,7 +61,8 @@ Phase 0 / Phase 1
 - [x] Composition Rules v0.1 (`docs/03-composition-rules.md`)
 - [x] Three informal examples (`examples/`)
 - [x] On-chain vs off-chain encoding (`docs/04-on-chain-encoding.md`)
-- [ ] Tooling (hash generator / composer)
+- [x] FormalSpecHash generator (`tools/formal-spec-hash/` — TS + Python)
+- [ ] Composition engine (tooling)
 
 ## License
 
