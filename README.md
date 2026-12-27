@@ -26,7 +26,7 @@ When multiple Genome Units interact in a transaction, their properties can be co
 - Not a replacement for theorem provers (it uses them)
 - Not dependent on Immortal Protocol, Cormia, or any other specific application
 
-## Core concepts (preview)
+## Core concepts
 
 | Term | Meaning |
 |------|--------|
@@ -37,19 +37,29 @@ When multiple Genome Units interact in a transaction, their properties can be co
 | **Provenance** | History of creation and composition |
 | **Inheritance** | Whether a property is inherited, strengthened or weakened |
 
-See [GLOSSARY.md](GLOSSARY.md) and [VISION.md](VISION.md).
+**Docs**
+
+- [VISION.md](VISION.md)
+- [GLOSSARY.md](GLOSSARY.md)
+- [Genome Unit (v0.1)](docs/01-genome-unit.md)
+- [FormalSpecHash (v0.1)](docs/02-formal-spec-hash.md)
+- [Composition Rules (v0.1)](docs/03-composition-rules.md)
+- [Examples](examples/)
 
 ## Project status
 
-Phase 0 – Foundations (in progress)
+Phase 0 / early Phase 1
 
 - [x] Repository
-- [x] Vision document (`VISION.md`)
-- [x] Glossary (`GLOSSARY.md`)
+- [x] Vision document
+- [x] Glossary
 - [x] License (Apache-2.0)
-- [ ] Minimal Genome Unit format
-- [ ] First Composition Rules (v0.1)
-- [ ] Three concrete examples (folders stubbed)
+- [x] Minimal Genome Unit format (`docs/01-genome-unit.md`)
+- [x] FormalSpecHash definition (`docs/02-formal-spec-hash.md`)
+- [x] Composition Rules v0.1 (`docs/03-composition-rules.md`)
+- [x] Three informal examples (`examples/`)
+- [ ] On-chain vs off-chain encoding notes (deeper)
+- [ ] Tooling (hash generator / composer)
 
 ## License
 
@@ -62,4 +72,4 @@ This project is intentionally independent. Future integrations with other Cardan
 ---
 
 **Repo:** https://github.com/LiberoNuvola/utxo-genome  
-**Default branch note:** currently `Immortal-Protocol` (account default). Consider renaming to `main` later.
+**Default branch:** `Immortal-Protocol` (account default). Consider renaming to `main` later.
