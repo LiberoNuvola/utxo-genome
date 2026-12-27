@@ -44,16 +44,22 @@ See [GLOSSARY.md](GLOSSARY.md) and [VISION.md](VISION.md).
 Phase 0 – Foundations (in progress)
 
 - [x] Repository
-- [ ] Vision document
-- [ ] Glossary
+- [x] Vision document (`VISION.md`)
+- [x] Glossary (`GLOSSARY.md`)
+- [x] License (Apache-2.0)
 - [ ] Minimal Genome Unit format
 - [ ] First Composition Rules (v0.1)
-- [ ] Three concrete examples
+- [ ] Three concrete examples (folders stubbed)
 
 ## License
 
-Apache-2.0 (planned). See LICENSE once added.
+Apache-2.0. See [LICENSE](LICENSE).
 
 ## Independence
 
 This project is intentionally independent. Future integrations with other Cardano projects (including Immortal / Cormia) are possible but optional and will be decided later.
+
+---
+
+**Repo:** https://github.com/LiberoNuvola/utxo-genome  
+**Default branch note:** currently `Immortal-Protocol` (account default). Consider renaming to `main` later.
