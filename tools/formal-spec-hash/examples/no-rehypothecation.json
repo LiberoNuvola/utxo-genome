@@ -1,0 +1,25 @@
+{
+  "format_version": "genome-spec-v0",
+  "invariants": [
+    {
+      "name": "no_rehypothecation",
+      "kind": "separation",
+      "parameters": {
+        "asset_class": "policy_P.asset_name_or_class",
+        "forbidden_contexts": ["collateral", "nested_obligation_lock"]
+      },
+      "strength": "required"
+    }
+  ],
+  "logic_binding": {
+    "kind": "informal",
+    "description": "Spend/re-lock only via paths that preserve separation"
+  },
+  "proof_obligations": [
+    "No accepting script may treat this asset as collateral without discharging or transferring the invariant."
+  ],
+  "meta": {
+    "title": "No-Rehypothecation example",
+    "example": "examples/no-rehypothecation"
+  }
+}
