@@ -1,0 +1,25 @@
+{
+  "format_version": "genome-spec-v0",
+  "invariants": [
+    {
+      "name": "conservation_of_value",
+      "kind": "conservation",
+      "parameters": {
+        "quantity": "asset_X_amount",
+        "scope": "this_script_outputs"
+      },
+      "strength": "required"
+    }
+  ],
+  "logic_binding": {
+    "kind": "informal",
+    "description": "Σ inputs = Σ outputs (+ explicit fees)"
+  },
+  "proof_obligations": [
+    "For all txs accepted by the script, conserved quantity holds."
+  ],
+  "meta": {
+    "title": "Conservation of Value example",
+    "example": "examples/conservation-of-value"
+  }
+}
